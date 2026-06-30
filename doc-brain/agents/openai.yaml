@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doc Brain"
+  short_description: "Create concise service context docs from the repo template."
+  default_prompt: "Create or update this repository README using the local doc template."

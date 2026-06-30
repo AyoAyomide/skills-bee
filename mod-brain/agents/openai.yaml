@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mod Brain"
+  short_description: "Read MODULE.md before code (project-agnostic)."
+  default_prompt: "Use this in repositories with module-level MODULE.md files. Before answering or editing code, identify the owning module and read its MODULE.md for purpose, conventions, dependencies, tags, and implementation notes. Works for backend, frontend, Unity, monorepo, or any project type."
